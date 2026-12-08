@@ -1,0 +1,7 @@
+# Meta's app files: not ours to publish, and too large for GitHub
+*.apk
+messenger-split-out/
+# Signing key: keep it private and backed up; updates only install with the same key
+*.jks
+# Screenshots show private chats
+*.png
